@@ -9,6 +9,10 @@ Un `.docx` es un ZIP: el script reemplaza el fichero de imagen interno
 (`word/media/...`) y, si el formato cambia (p. ej. PNG por JPG), ajusta la
 extensión, la relación y el tipo de contenido.
 
+## Flujo de Trabajo: Generación e inserción de Gráficas/Figuras
+
+![Flujo de Trabajo: Generación e inserción de Gráficas/Figuras](flujo-trabajo.jpg)
+
 ## Uso
 
 Listar las imágenes del documento con su pie de figura:
