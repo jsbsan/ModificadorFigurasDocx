@@ -42,3 +42,24 @@ puedes elegir otro nombre.
   todas sus apariciones, porque comparten el mismo fichero interno.
 - El pie de figura se busca en el párrafo siguiente a la imagen (o el
   anterior) cuando empieza por «Figura».
+
+## Sustituir varias de una vez (lote)
+
+```bash
+python sustituir_figura.py memoria.docx --lote cambios.csv
+```
+
+El CSV lleva las columnas `figura,pie,imagen` (se acepta `;` como
+separador, como exporta Excel en español). En cada fila se rellena
+`figura` o `pie`, no ambos, y la ruta de la imagen nueva; las rutas
+relativas se buscan junto al CSV:
+
+```csv
+figura;pie;imagen
+3;;figuras/nueva-3.png
+;Figura 7;figuras/nueva-7.jpg
+```
+
+Todo se valida antes de escribir: si una fila falla (imagen que no
+existe, pie ambiguo, figura fuera de rango), no se genera documento.
+El resultado se guarda como `<documento>_figuras.docx`.
