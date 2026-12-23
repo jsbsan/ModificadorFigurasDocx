@@ -11,7 +11,7 @@ extensión, la relación y el tipo de contenido.
 
 ## Flujo de Trabajo: Generación e inserción de Gráficas/Figuras
 
-![Flujo de Trabajo: Generación e inserción de Gráficas/Figuras](flujo-trabajo.jpg)
+![Flujo de Trabajo: Generación e inserción de Gráficas/Figuras](flujo-trabajo.svg)
 
 ## Uso
 
